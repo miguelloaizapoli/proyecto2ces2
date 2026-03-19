@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><title>Petición 5</title></head>
+<body>
+    <h2>Libro más extenso</h2>
+    <div th:if="${libro != null}">
+        <p>Título: <span th:text="${libro.titulo}"></span></p>
+        <p>Páginas: <span th:text="${libro.paginas}"></span></p>
+        <p>Precio: $<span th:text="${libro.precio}"></span></p>
+    </div>
+</body>
+</html>

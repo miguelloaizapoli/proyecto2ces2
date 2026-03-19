@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><title>Petición 3</title></head>
+<body>
+    <h2>Títulos de todos los Libros</h2>
+    <ul>
+        <li th:each="titulo : ${titulos}" th:text="${titulo}"></li>
+    </ul>
+</body>
+</html>
